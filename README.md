@@ -6,7 +6,5 @@ Extra information …
 
 
 
-
-
-Hello world
+Example feature changes documented here.
 
